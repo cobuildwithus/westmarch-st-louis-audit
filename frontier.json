@@ -1,0 +1,12 @@
+{
+  "slug": "st-louis-audit",
+  "nodeId": "st-louis-audit",
+  "title": "St. Louis spending audit",
+  "shortLabel": "St. Louis audit",
+  "question": "Where does St. Louis's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-st-louis-audit",
+  "benchmarkToolsSha": null
+}
